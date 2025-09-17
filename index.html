@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justin Alexander's - Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-animation"></div>
+
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">[DEVELOPER]</div>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showSection('about')">About</a></li>
+                <li><a href="#" onclick="showSection('skills')">Skills</a></li>
+                <li><a href="#" onclick="showSection('projects')">Projects</a></li>
+                <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+                <li><a href="#" onclick="showSection('resume')">Resume</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- ADD THIS CONTAINER AND GRID STRUCTURE -->
+    <div class="container">
+        <div class="main-grid">
+            <div class="terminal-section">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <div class="terminal-button" style="background: #ff5f57;"></div>
+                        <div class="terminal-button" style="background: #ffbd2e;"></div>
+                        <div class="terminal-button" style="background: #28ca42;"></div>
+                    </div>
+                    <div class="terminal-title">portfolio@terminal:~$</div>
+                </div>
+                <div class="terminal-content" id="terminal-content">
+                    <div class="terminal-output">
+<span class="prompt">guest@portfolio:~$</span> <span class="command">welcome</span>
+
+██╗    ██╗███████╗██╗      ██████╗ ██████╗ ███╗   ███╗███████╗
+██║    ██║██╔════╝██║     ██╔════╝██╔═══██╗████╗ ████║██╔════╝
+██║ █╗ ██║█████╗  ██║     ██║     ██║   ██║██╔████╔██║█████╗  
+██║███╗██║██╔══╝  ██║     ██║     ██║   ██║██║╚██╔╝██║██╔══╝  
+╚███╔███╔╝███████╗███████╗╚██████╗╚██████╔╝██║ ╚═╝ ██║███████╗
+ ╚══╝╚══╝ ╚══════╝╚══════╝ ╚═════╝ ╚═════╝ ╚═╝     ╚═╝╚══════╝
+
+Welcome to my interactive portfolio terminal!
+Type 'help' to see available commands.
+
+<span class="prompt">guest@portfolio:~$</span> </div>
+                    <div class="terminal-input-container">
+                        <span class="prompt">guest@portfolio:~$</span>
+                        <input type="text" class="terminal-input" id="terminal-input" autocomplete="off">
+                        <span class="cursor"></span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- ADD THIS INFO SECTION -->
+            <div class="info-section">
+                <div class="info-card">
+                    <h2>👋 Hello, World!</h2>
+                    <p>I'm a passionate computer science student with a love for creating innovative solutions. This interactive terminal showcases my projects and skills - try typing commands on the left!</p>
+                </div>
+                
+                <div class="info-card">
+                    <h2>🚀 Quick Start</h2>
+                    <p>New to terminals? No worries! Try typing 'about' or 'projects' in the terminal to explore my work. You can also use the navigation menu above.</p>
+                </div>
+                
+                <div class="info-card">
+                    <h2>💡 Interactive Experience</h2>
+                    <p>This isn't just a regular portfolio - it's a fully interactive experience that demonstrates both my technical skills and creativity. Every command reveals something new!</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ADD CONTENT SECTIONS -->
+        <div id="about-section" class="content-section">
+            <h2>About Me</h2>
+            <p>I'm a dedicated computer science student with a passion for software development and problem-solving...</p>
+        </div>
+        
+        <div id="skills-section" class="content-section">
+            <h2>Technical Skills</h2>
+            <p>My technical skills include...</p>
+        </div>
+        
+        <div id="projects-section" class="content-section">
+            <h2>Projects</h2>
+            <p>Here are some of my recent projects...</p>
+        </div>
+        
+        <div id="contact-section" class="content-section">
+            <h2>Contact Information</h2>
+            <p>Feel free to reach out to me...</p>
+        </div>
+        
+        <div id="resume-section" class="content-section">
+            <h2>Resume</h2>
+            <p>Download my resume...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
